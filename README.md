@@ -1,4 +1,4 @@
-# Windows Incident Investigation
+# Windows Triage Timeline
 
 [![CI](https://github.com/nicolasferrerm/windows-incident-investigation/actions/workflows/ci.yml/badge.svg)](https://github.com/nicolasferrerm/windows-incident-investigation/actions/workflows/ci.yml)
 
